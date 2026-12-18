@@ -1,0 +1,654 @@
+{
+ "settings": {
+  "cardPrice": 5000,
+  "delivery": [
+   {
+    "id": "ambil",
+    "n": "Ambil di toko",
+    "d": "Gratis",
+    "p": 0
+   },
+   {
+    "id": "kurir",
+    "n": "Kurir dalam kota",
+    "d": "Rp20.000",
+    "p": 20000
+   }
+  ],
+  "maxStems": 40,
+  "minStems": 3
+ },
+ "flowers": [
+  {
+   "id": "mawar-merah",
+   "n": "Mawar merah",
+   "s": "rose",
+   "c": [
+    "#B3123A",
+    "#7E0B26",
+    "#D9314F"
+   ],
+   "p": 15000,
+   "k": "utama",
+   "w": "Merah",
+   "m": "Cinta yang dalam",
+   "available": true
+  },
+  {
+   "id": "mawar-pink",
+   "n": "Mawar pink",
+   "s": "rose",
+   "c": [
+    "#F07CA0",
+    "#D0517E",
+    "#F9AEC5"
+   ],
+   "p": 15000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Kekaguman dan rasa syukur",
+   "available": true
+  },
+  {
+   "id": "mawar-putih",
+   "n": "Mawar putih",
+   "s": "rose",
+   "c": [
+    "#FBF4EC",
+    "#E2D3C4",
+    "#FFFFFF"
+   ],
+   "p": 15000,
+   "k": "utama",
+   "w": "Putih",
+   "m": "Ketulusan dan awal baru",
+   "available": true
+  },
+  {
+   "id": "mawar-peach",
+   "n": "Mawar peach",
+   "s": "rose",
+   "c": [
+    "#F8B08A",
+    "#DE865F",
+    "#FFD0B5"
+   ],
+   "p": 16000,
+   "k": "utama",
+   "w": "Oranye",
+   "m": "Terima kasih yang tulus",
+   "available": true
+  },
+  {
+   "id": "mawar-kuning",
+   "n": "Mawar kuning",
+   "s": "rose",
+   "c": [
+    "#FFD23F",
+    "#E3A912",
+    "#FFE587"
+   ],
+   "p": 15000,
+   "k": "utama",
+   "w": "Kuning",
+   "m": "Persahabatan",
+   "available": true
+  },
+  {
+   "id": "matahari",
+   "n": "Bunga matahari",
+   "s": "sunflower",
+   "c": [
+    "#F9C80E",
+    "#5A3A1A",
+    "#E5A60A"
+   ],
+   "p": 18000,
+   "k": "utama",
+   "w": "Kuning",
+   "m": "Semangat dan keceriaan",
+   "available": true
+  },
+  {
+   "id": "daisy",
+   "n": "Daisy",
+   "s": "daisy",
+   "c": [
+    "#FFFFFF",
+    "#F6C445"
+   ],
+   "p": 8000,
+   "k": "kecil",
+   "w": "Putih",
+   "m": "Kepolosan dan harapan",
+   "available": true
+  },
+  {
+   "id": "tulip-merah",
+   "n": "Tulip merah",
+   "s": "tulip",
+   "c": [
+    "#D7263D",
+    "#A51C30"
+   ],
+   "p": 20000,
+   "k": "utama",
+   "w": "Merah",
+   "m": "Cinta yang sempurna",
+   "available": true
+  },
+  {
+   "id": "tulip-kuning",
+   "n": "Tulip kuning",
+   "s": "tulip",
+   "c": [
+    "#FFD23F",
+    "#E3AE16"
+   ],
+   "p": 20000,
+   "k": "utama",
+   "w": "Kuning",
+   "m": "Kebahagiaan",
+   "available": true
+  },
+  {
+   "id": "tulip-ungu",
+   "n": "Tulip ungu",
+   "s": "tulip",
+   "c": [
+    "#9466C2",
+    "#6B3F91"
+   ],
+   "p": 20000,
+   "k": "utama",
+   "w": "Ungu",
+   "m": "Keanggunan",
+   "available": true
+  },
+  {
+   "id": "tulip-pink",
+   "n": "Tulip pink",
+   "s": "tulip",
+   "c": [
+    "#F49AB8",
+    "#DB6F95"
+   ],
+   "p": 20000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Kepedulian",
+   "available": true
+  },
+  {
+   "id": "lili-putih",
+   "n": "Lili putih",
+   "s": "lily",
+   "c": [
+    "#FFFFFF",
+    "#ECE5D6",
+    "#D8CDB6"
+   ],
+   "p": 25000,
+   "k": "utama",
+   "w": "Putih",
+   "m": "Kemurnian",
+   "available": true
+  },
+  {
+   "id": "lili-stargazer",
+   "n": "Lili stargazer",
+   "s": "lily",
+   "c": [
+    "#F25C8D",
+    "#D33A6E",
+    "#8E0E3F"
+   ],
+   "p": 28000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Ambisi dan keberanian",
+   "available": true
+  },
+  {
+   "id": "lili-oranye",
+   "n": "Lili oranye",
+   "s": "lily",
+   "c": [
+    "#FF8A3D",
+    "#E66A1F",
+    "#A8400C"
+   ],
+   "p": 26000,
+   "k": "utama",
+   "w": "Oranye",
+   "m": "Semangat membara",
+   "available": true
+  },
+  {
+   "id": "anggrek-ungu",
+   "n": "Anggrek ungu",
+   "s": "orchid",
+   "c": [
+    "#B56FD1",
+    "#7A2E98",
+    "#9450B3"
+   ],
+   "p": 30000,
+   "k": "utama",
+   "w": "Ungu",
+   "m": "Kemewahan",
+   "available": true
+  },
+  {
+   "id": "anggrek-putih",
+   "n": "Anggrek bulan putih",
+   "s": "orchid",
+   "c": [
+    "#FFFFFF",
+    "#E68AB0",
+    "#EFE8F0"
+   ],
+   "p": 30000,
+   "k": "utama",
+   "w": "Putih",
+   "m": "Keindahan yang anggun",
+   "available": true
+  },
+  {
+   "id": "krisan-kuning",
+   "n": "Krisan kuning",
+   "s": "krisan",
+   "c": [
+    "#FFD23F",
+    "#F5B800"
+   ],
+   "p": 9000,
+   "k": "kecil",
+   "w": "Kuning",
+   "m": "Persahabatan",
+   "available": true
+  },
+  {
+   "id": "krisan-putih",
+   "n": "Krisan putih",
+   "s": "krisan",
+   "c": [
+    "#FFFFFF",
+    "#EEE6D8"
+   ],
+   "p": 9000,
+   "k": "kecil",
+   "w": "Putih",
+   "m": "Kesetiaan",
+   "available": true
+  },
+  {
+   "id": "gerbera-oranye",
+   "n": "Gerbera oranye",
+   "s": "gerbera",
+   "c": [
+    "#FF7A1A",
+    "#FFB067",
+    "#3B2A12"
+   ],
+   "p": 12000,
+   "k": "utama",
+   "w": "Oranye",
+   "m": "Keceriaan",
+   "available": true
+  },
+  {
+   "id": "gerbera-pink",
+   "n": "Gerbera pink",
+   "s": "gerbera",
+   "c": [
+    "#F26B9A",
+    "#F9A8C4",
+    "#3B2A12"
+   ],
+   "p": 12000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Kegembiraan",
+   "available": true
+  },
+  {
+   "id": "peony-pink",
+   "n": "Peony pink",
+   "s": "peony",
+   "c": [
+    "#F48FB1",
+    "#E26A93",
+    "#FBC3D5"
+   ],
+   "p": 35000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Romansa dan kemakmuran",
+   "available": true
+  },
+  {
+   "id": "peony-putih",
+   "n": "Peony putih",
+   "s": "peony",
+   "c": [
+    "#FFF8F2",
+    "#EFE1D6",
+    "#FCEFD9"
+   ],
+   "p": 35000,
+   "k": "utama",
+   "w": "Putih",
+   "m": "Kebahagiaan pernikahan",
+   "available": true
+  },
+  {
+   "id": "hydrangea-biru",
+   "n": "Hydrangea biru",
+   "s": "hydrangea",
+   "c": [
+    "#7FA8E6",
+    "#A7C5F0"
+   ],
+   "p": 32000,
+   "k": "utama",
+   "w": "Biru",
+   "m": "Ketulusan hati",
+   "available": true
+  },
+  {
+   "id": "hydrangea-ungu",
+   "n": "Hydrangea ungu",
+   "s": "hydrangea",
+   "c": [
+    "#B392D8",
+    "#D0B8EA"
+   ],
+   "p": 32000,
+   "k": "utama",
+   "w": "Ungu",
+   "m": "Rasa syukur",
+   "available": true
+  },
+  {
+   "id": "carnation-merah",
+   "n": "Anyelir merah",
+   "s": "carnation",
+   "c": [
+    "#C8213F",
+    "#E04B66"
+   ],
+   "p": 10000,
+   "k": "utama",
+   "w": "Merah",
+   "m": "Kasih sayang ibu",
+   "available": true
+  },
+  {
+   "id": "carnation-pink",
+   "n": "Anyelir pink",
+   "s": "carnation",
+   "c": [
+    "#F3A0BC",
+    "#F8C3D5"
+   ],
+   "p": 10000,
+   "k": "utama",
+   "w": "Pink",
+   "m": "Kasih yang tak terlupa",
+   "available": true
+  },
+  {
+   "id": "lisianthus-ungu",
+   "n": "Lisianthus ungu",
+   "s": "lisianthus",
+   "c": [
+    "#A06CC8",
+    "#C9A6E2"
+   ],
+   "p": 18000,
+   "k": "utama",
+   "w": "Ungu",
+   "m": "Penghargaan",
+   "available": true
+  },
+  {
+   "id": "ranunculus-peach",
+   "n": "Ranunculus peach",
+   "s": "ranunculus",
+   "c": [
+    "#FBB89A",
+    "#FFD4BF",
+    "#E89A78"
+   ],
+   "p": 22000,
+   "k": "utama",
+   "w": "Oranye",
+   "m": "Pesona yang memikat",
+   "available": true
+  },
+  {
+   "id": "calla-lily",
+   "n": "Calla lily",
+   "s": "calla",
+   "c": [
+    "#FFFFFF",
+    "#F2C230"
+   ],
+   "p": 26000,
+   "k": "utama",
+   "w": "Putih",
+   "m": "Keindahan yang elegan",
+   "available": true
+  },
+  {
+   "id": "cosmos-pink",
+   "n": "Kosmos pink",
+   "s": "cosmos",
+   "c": [
+    "#F59FC0",
+    "#F5C02E"
+   ],
+   "p": 9000,
+   "k": "kecil",
+   "w": "Pink",
+   "m": "Harmoni",
+   "available": true
+  },
+  {
+   "id": "aster-ungu",
+   "n": "Aster ungu",
+   "s": "aster",
+   "c": [
+    "#9B7BD4",
+    "#F6C445"
+   ],
+   "p": 8000,
+   "k": "kecil",
+   "w": "Ungu",
+   "m": "Kebijaksanaan",
+   "available": true
+  },
+  {
+   "id": "babys-breath",
+   "n": "Baby’s breath",
+   "s": "babybreath",
+   "c": [],
+   "p": 7000,
+   "k": "kecil",
+   "w": "Putih",
+   "m": "Cinta abadi",
+   "available": true
+  },
+  {
+   "id": "lavender",
+   "n": "Lavender",
+   "s": "lavender",
+   "c": [
+    "#9C7BD0",
+    "#7B5BB5"
+   ],
+   "p": 10000,
+   "k": "kecil",
+   "w": "Ungu",
+   "m": "Ketenangan",
+   "available": true
+  },
+  {
+   "id": "kamomil",
+   "n": "Kamomil",
+   "s": "chamomile",
+   "c": [
+    "#FFFFFF",
+    "#F5C02E"
+   ],
+   "p": 7000,
+   "k": "kecil",
+   "w": "Putih",
+   "m": "Kesabaran",
+   "available": true
+  },
+  {
+   "id": "melati",
+   "n": "Melati",
+   "s": "jasmine",
+   "c": [],
+   "p": 8000,
+   "k": "kecil",
+   "w": "Putih",
+   "m": "Kesucian, bunga nasional Indonesia",
+   "available": true
+  },
+  {
+   "id": "eucalyptus",
+   "n": "Daun eucalyptus",
+   "s": "eucalyptus",
+   "c": [],
+   "p": 6000,
+   "k": "daun",
+   "w": "Hijau",
+   "m": "Kesegaran",
+   "available": true
+  },
+  {
+   "id": "pakis",
+   "n": "Daun pakis",
+   "s": "fern",
+   "c": [],
+   "p": 5000,
+   "k": "daun",
+   "w": "Hijau",
+   "m": "Ketulusan",
+   "available": true
+  },
+  {
+   "id": "kapas",
+   "n": "Bunga kapas",
+   "s": "cotton",
+   "c": [],
+   "p": 9000,
+   "k": "daun",
+   "w": "Putih",
+   "m": "Kemakmuran",
+   "available": true
+  }
+ ],
+ "wraps": [
+  {
+   "id": "kraft",
+   "n": "Kraft cokelat",
+   "a": "#C89B6D",
+   "b": "#A87C52",
+   "p": 10000
+  },
+  {
+   "id": "pink",
+   "n": "Kertas Korea pink",
+   "a": "#F4A7BB",
+   "b": "#E2829D",
+   "p": 15000
+  },
+  {
+   "id": "susu",
+   "n": "Putih susu",
+   "a": "#FBF5EE",
+   "b": "#E6DACD",
+   "p": 15000
+  },
+  {
+   "id": "hitam",
+   "n": "Hitam elegan",
+   "a": "#2E262B",
+   "b": "#171215",
+   "p": 18000
+  },
+  {
+   "id": "lilac",
+   "n": "Lilac",
+   "a": "#CDB9E8",
+   "b": "#AA94D0",
+   "p": 15000
+  },
+  {
+   "id": "sage",
+   "n": "Hijau sage",
+   "a": "#B3C7AC",
+   "b": "#8FA788",
+   "p": 15000
+  },
+  {
+   "id": "koran",
+   "n": "Koran vintage",
+   "a": "#EFE8D8",
+   "b": "#D6CAB2",
+   "p": 12000,
+   "pat": "n"
+  },
+  {
+   "id": "polka",
+   "n": "Polkadot biru",
+   "a": "#BFD9F2",
+   "b": "#97BCE2",
+   "p": 15000,
+   "pat": "d"
+  }
+ ],
+ "ribbons": [
+  {
+   "id": "satin-merah",
+   "n": "Satin merah",
+   "c": "#B3123A",
+   "p": 5000
+  },
+  {
+   "id": "pink",
+   "n": "Pink",
+   "c": "#F07CA0",
+   "p": 5000
+  },
+  {
+   "id": "putih",
+   "n": "Putih",
+   "c": "#FFFFFF",
+   "p": 5000
+  },
+  {
+   "id": "emas",
+   "n": "Emas",
+   "c": "#D4A63A",
+   "p": 7000
+  },
+  {
+   "id": "hitam",
+   "n": "Hitam",
+   "c": "#1D1A1C",
+   "p": 5000
+  },
+  {
+   "id": "sage",
+   "n": "Sage",
+   "c": "#7E9C7A",
+   "p": 5000
+  }
+ ]
+}
